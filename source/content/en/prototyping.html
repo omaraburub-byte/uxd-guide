@@ -1,0 +1,47 @@
+<!--meta {"lede": "A <b>prototype</b> is a testable model of the design. Build it from standard <b>UI components</b>, and show each component's <b>states</b>.", "read": 11, "level": 2, "source": "Ch. 10", "ghost": "PR"} -->
+<section data-title="Why it matters" class="why-blk">
+<!--sl 10:1-2-->
+<ul class="why"><li><span>UI components and states are listed, matched and drawn in the practical exam.</span></li></ul>
+</section>
+<section data-title="What is a prototype?">
+<!--sl 10:3-5-->
+<p>A <b>prototype</b> is an early model of a product, built to test an idea with users before the real product exists. Prototyping lets you find problems when they are cheap to fix.</p>
+</section>
+<section data-title="Prototype levels">
+<!--sl 10:6-11-->
+<p>Like wireframes, prototypes range from rough to realistic:</p><ul><li><b>Low-fidelity:</b> paper sketches or simple clickable boxes: quick tests of idea and flow.</li><li><b>Mid-fidelity:</b> digital screens with basic links, no final visuals.</li><li><b>High-fidelity:</b> close to the real product: real visuals, content and interaction, so tests feel real.</li></ul>
+<p>Use low fidelity early and often; use high fidelity when the structure is settled.</p>
+</section>
+<section data-title="General UI components">
+<!--sl 10:12-33-->
+<p>Interfaces are assembled from a small set of reusable components. Know each one's purpose:</p><div class="tbl-wrap"><table><thead><tr><th>Component</th><th>Purpose</th></tr></thead><tbody><tr><td>Button</td><td>Triggers an action</td></tr><tr><td>Checkbox</td><td>Select zero or more options</td></tr><tr><td>Radio button</td><td>Select exactly one of several options</td></tr><tr><td>Toggle switch</td><td>Turn a setting on or off immediately</td></tr><tr><td>Text input</td><td>Type text or numbers</td></tr><tr><td>Menu</td><td>List of navigation links or actions</td></tr><tr><td>Form</td><td>Group of inputs that collects information</td></tr><tr><td>Modal</td><td>Overlay that demands a decision before continuing</td></tr><tr><td>Card</td><td>A container that groups related content</td></tr><tr><td>Header</td><td>Top area with logo, title and navigation</td></tr><tr><td>Footer</td><td>Bottom area with links and legal information</td></tr><tr><td>Accordion</td><td>Expands and collapses sections of content</td></tr><tr><td>List</td><td>Ordered or unordered items</td></tr><tr><td>Breadcrumbs</td><td>Shows where you are and the path back</td></tr><tr><td>Pagination</td><td>Splits content across numbered pages</td></tr><tr><td>Divider</td><td>Line separating groups of content</td></tr><tr><td>Date picker</td><td>Choose a date from a calendar</td></tr><tr><td>Loader</td><td>Shows that something is loading</td></tr><tr><td>Progress tracker</td><td>Shows steps completed in a process</td></tr><tr><td>Slider</td><td>Choose a value along a range</td></tr></tbody></table></div>
+</section>
+<section data-title="UI component states">
+<!--sl 10:34-44-->
+<p>A component changes appearance as the user interacts. Prototype every state:</p><div class="tbl-wrap"><table><thead><tr><th>State</th><th>Meaning</th></tr></thead><tbody><tr><td><b>Enabled</b></td><td>Ready to use, the default</td></tr><tr><td><b>Disabled</b></td><td>Not available now, usually greyed out</td></tr><tr><td><b>Hover</b></td><td>Pointer is over it</td></tr><tr><td><b>Focused</b></td><td>Selected by keyboard or tab and ready for input</td></tr><tr><td><b>Selected</b></td><td>Chosen by the user among options</td></tr><tr><td><b>Activated</b></td><td>Currently pressed or in use</td></tr><tr><td><b>Dragged</b></td><td>Being moved by the user</td></tr><tr><td><b>On</b></td><td>Switch or option is active</td></tr><tr><td><b>Off</b></td><td>Switch or option is inactive</td></tr><tr><td><b>Error</b></td><td>Something is wrong; tell the user how to fix it</td></tr></tbody></table></div><div class="tip"><p><b>Accessibility:</b> never show a state by colour alone; add an icon, text or outline so everyone can tell.</p></div>
+</section>
+<section data-title="Common mistakes">
+<div class="mist"><div><p><b>Only designing the default state.</b> Real users meet hover, focus, disabled and error states constantly.</p></div><div><p><b>Using checkboxes for one-of-many.</b> Use radio buttons when only one choice is allowed.</p></div><div><p><b>Error states that say only 'Error'.</b> Say what is wrong and how to fix it.</p></div></div>
+</section>
+<section data-title="Check yourself" data-kind="quiz">
+<div class="quiz" data-quiz='[{"q": "Choosing exactly one of several options uses...", "o": ["Checkboxes", "Radio buttons", "Sliders", "Dividers"], "a": 1, "w": "Radio buttons allow one selection."}, {"q": "A greyed-out Submit button is in which state?", "o": ["Enabled", "Disabled", "Hover", "Dragged"], "a": 1, "w": "Disabled."}, {"q": "Which shows where you are in a site hierarchy?", "o": ["Breadcrumbs", "Pagination", "Accordion", "Loader"], "a": 0, "w": "Breadcrumbs show the path."}, {"q": "The state when the pointer is over a button is...", "o": ["Focused", "Hover", "Selected", "Error"], "a": 1, "w": "Hover."}]'></div>
+</section>
+<section data-title="Hands-on lab" class="deep" data-kind="lab">
+<p>Pick the right component.</p>
+<div class="hx" data-lab="choose" data-id="pr-comp" data-cfg="{&quot;exercises&quot;: [{&quot;prompt&quot;: &quot;The user can pick only one of three delivery speeds.&quot;, &quot;options&quot;: [&quot;Radio buttons&quot;, &quot;Checkboxes&quot;, &quot;Slider&quot;, &quot;Divider&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Exactly one choice: radio buttons.&quot;}, {&quot;prompt&quot;: &quot;The user can select any number of toppings.&quot;, &quot;options&quot;: [&quot;Checkboxes&quot;, &quot;Radio buttons&quot;, &quot;Breadcrumbs&quot;, &quot;Loader&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Zero or more: checkboxes.&quot;}, {&quot;prompt&quot;: &quot;Show &#x27;Home &gt; Shoes &gt; Running&#x27; at the top.&quot;, &quot;options&quot;: [&quot;Breadcrumbs&quot;, &quot;Pagination&quot;, &quot;Accordion&quot;, &quot;Modal&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Breadcrumbs show the path.&quot;}, {&quot;prompt&quot;: &quot;Choose a price along a range from $0 to $500.&quot;, &quot;options&quot;: [&quot;Slider&quot;, &quot;Toggle&quot;, &quot;Menu&quot;, &quot;Date picker&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Sliders choose a value on a range.&quot;}, {&quot;prompt&quot;: &quot;Turn notifications on or off immediately.&quot;, &quot;options&quot;: [&quot;Toggle switch&quot;, &quot;Checkbox in a form&quot;, &quot;Pagination&quot;, &quot;Footer&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;A toggle changes a setting at once.&quot;}]}"></div>
+</section>
+<section data-title="Hands-on lab: UI states" class="deep" data-kind="lab">
+<p>Name the UI state.</p>
+<div class="hx" data-lab="choose" data-id="pr-state" data-cfg="{&quot;exercises&quot;: [{&quot;prompt&quot;: &quot;The Pay button is grey and cannot be pressed until the form is complete.&quot;, &quot;options&quot;: [&quot;Disabled&quot;, &quot;Enabled&quot;, &quot;Hover&quot;, &quot;On&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Not available now: disabled.&quot;}, {&quot;prompt&quot;: &quot;A field has a blue outline because the user tabbed into it.&quot;, &quot;options&quot;: [&quot;Focused&quot;, &quot;Hover&quot;, &quot;Dragged&quot;, &quot;Off&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Keyboard focus: focused.&quot;}, {&quot;prompt&quot;: &quot;A card is being moved across the board.&quot;, &quot;options&quot;: [&quot;Dragged&quot;, &quot;Selected&quot;, &quot;Disabled&quot;, &quot;Enabled&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Being moved: dragged.&quot;}, {&quot;prompt&quot;: &quot;A field turns red with &#x27;Enter a valid email&#x27;.&quot;, &quot;options&quot;: [&quot;Error&quot;, &quot;Hover&quot;, &quot;Off&quot;, &quot;Activated&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;An error state explains the problem.&quot;}, {&quot;prompt&quot;: &quot;The pointer is over a link and it becomes underlined.&quot;, &quot;options&quot;: [&quot;Hover&quot;, &quot;Focused&quot;, &quot;Selected&quot;, &quot;On&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Pointer over it: hover.&quot;}]}"></div>
+</section>
+<section data-title="Practice" data-kind="practice">
+<div class="q"><span class="qn">Q24</span><span class="tag">List</span>
+Give five UI states.
+<details><summary>Answer</summary><div class="ans">Enabled, disabled, hover, focused, selected (also activated, dragged, on, off, error).</div></details>
+</div>
+<div class="q"><span class="qn">Q25</span><span class="tag">Apply</span>
+A form field is left empty. Which state and what should it show?
+<details><summary>Answer</summary><div class="ans">Error state, with a clear message near the field, such as 'Please enter your email', and not colour alone.</div></details>
+</div>
+
+</section>

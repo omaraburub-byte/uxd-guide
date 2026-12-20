@@ -1,0 +1,60 @@
+<!--meta {"lede": "Colour changes how a product is judged, understood and used. Learn the wheel, warm vs cool, schemes, the <b>60-30-10 rule</b>, and <b>contrast</b> for accessibility.", "read": 13, "level": 2, "source": "Ch. 11", "ghost": "C"} -->
+<section data-title="Why it matters" class="why-blk">
+<!--sl 11:1-2-->
+<ul class="why"><li><span>Colour theory vocabulary (hue, saturation, value, shade, tint, tone) and 60-30-10 are direct exam questions.</span></li><li><span>Colour contrast is a measurable accessibility requirement.</span></li></ul>
+</section>
+<section data-title="Colours in UXD">
+<!--sl 11:3-4-->
+<p>Research cited in the lecture: users take about <b>90 seconds</b> to judge the quality of an online product, and <b>62% to 90%</b> of product judgements are influenced by colour, at a subconscious level. The way to know which colours work together is <b>colour theory</b>.</p>
+</section>
+<section data-title="The colour wheel">
+<!--sl 11:5-8-->
+<p><b>Primary colours:</b> red, yellow, blue (cannot be made by mixing others). <b>Secondary colours:</b> orange, green, purple (each mixes two primaries). <b>Tertiary</b> colours sit between.</p>
+<p>Perception varies by gender and age: for example, men tend to prefer grey, white and black more than women do, and combining red and blue can look confusing to some users. Always test with your own audience.</p>
+</section>
+<section data-title="Meaning of colours">
+<!--sl 11:9-18-->
+<div class="two"><div><p><b>Warm colours</b> (red, orange, yellow) bring warmth and comfort, and for some people anger, hostility or passion.</p></div><div><p><b>Cool colours</b> (blue, green, indigo, violet) suggest calm, quiet, trust, confidence. Many technology brands use them.</p></div></div><div class="tbl-wrap"><table><thead><tr><th>Colour</th><th>Typical meaning</th></tr></thead><tbody><tr><td>Red</td><td>Anger, love, confidence, passion, danger (both positive and negative)</td></tr><tr><td>Orange</td><td>Excitement, attention-getting; used for calls to action</td></tr><tr><td>Yellow</td><td>Joy, happiness, sunlight; common in social media</td></tr><tr><td>Green</td><td>Growth, health, nature, success</td></tr><tr><td>Blue</td><td>Trust, calm, security; very common for business and technology</td></tr><tr><td>Purple</td><td>Creativity, luxury, imagination</td></tr><tr><td>Black / white / grey</td><td>Sophistication, simplicity, neutrality</td></tr></tbody></table></div><p>Meanings change across cultures, so check your audience.</p>
+</section>
+<section data-title="Colour balance and schemes">
+<!--sl 11:19-26-->
+<ul><li><b>Analogous scheme:</b> colours next to each other on the wheel; variety comes from saturation and brightness. Calm and harmonious.</li><li><b>Complementary scheme:</b> colours opposite each other on the wheel; strong contrast and energy.</li></ul><div class="rule"><div class="eq">60 : 30 : 10</div><div class="terms"><div><var>60%</var>dominant (main) colour, e.g. backgrounds</div><div><var>30%</var>secondary colour, e.g. panels and sections</div><div><var>10%</var>accent colour, e.g. buttons and highlights</div></div></div><p>Using the accent sparingly makes calls to action stand out.</p>
+</section>
+<section data-title="Hue, saturation and value">
+<!--sl 11:27-34-->
+<ul><li><b>Hue</b> is the colour itself (another word for colour).</li><li><b>Saturation</b> is intensity or purity: vivid to dull.</li><li><b>Value</b> (brightness) is how dark or light it is.</li></ul>
+<p><b>Shade, tint and tone</b> are variations of one hue:</p><div class="tbl-wrap"><table><thead><tr><th>Variation</th><th>Made by adding</th></tr></thead><tbody><tr><td><b>Shade</b></td><td>Black (darker)</td></tr><tr><td><b>Tint</b></td><td>White (lighter)</td></tr><tr><td><b>Tone</b></td><td>Grey (muted)</td></tr></tbody></table></div>
+</section>
+<section data-title="Accessibility and contrast">
+<!--sl 11:35-40-->
+<p>Text must be readable by people with low vision or colour-blindness, and in bright light. The WCAG guideline uses a <b>contrast ratio</b> between text and background:</p><div class="tbl-wrap"><table><thead><tr><th>Level</th><th>Normal text</th><th>Large text</th></tr></thead><tbody><tr><td>AA (minimum)</td><td>4.5 : 1</td><td>3 : 1</td></tr><tr><td>AAA (enhanced)</td><td>7 : 1</td><td>4.5 : 1</td></tr></tbody></table></div><p>Never use colour alone to carry meaning (such as red = error): add text or icons. Palette tools such as Adobe Color help build accessible schemes.</p>
+</section>
+<section data-title="Common mistakes">
+<div class="mist"><div><p><b>Using the accent colour everywhere.</b> Accent = 10%. If everything shouts, nothing does.</p></div><div><p><b>Light grey text on white.</b> It looks elegant but fails contrast.</p></div><div><p><b>Relying on red vs green only.</b> Many users are colour-blind; add an icon or text.</p></div></div>
+</section>
+<section data-title="Check yourself" data-kind="quiz">
+<div class="quiz" data-quiz='[{"q": "Which is a secondary colour?", "o": ["Red", "Orange", "Blue", "Yellow"], "a": 1, "w": "Orange (red + yellow)."}, {"q": "What does adding white to a colour make?", "o": ["Shade", "Tint", "Tone", "Hue"], "a": 1, "w": "Tint = colour + white."}, {"q": "The 60-30-10 rule&#39;s 10 is for...", "o": ["Main colour", "Secondary colour", "Accent colour", "Background"], "a": 2, "w": "10% accent."}, {"q": "The AA minimum contrast for normal text is...", "o": ["2 : 1", "3 : 1", "4.5 : 1", "7 : 1"], "a": 2, "w": "WCAG AA: 4.5 : 1."}]'></div>
+</section>
+<section data-title="Hands-on lab" class="deep" data-kind="lab">
+<p>Decide whether each colour pair meets WCAG AA (4.5 : 1 for normal text, 3 : 1 for large text). The answer shows the real contrast ratio.</p>
+<div class="hx" data-lab="contrast" data-id="col-contrast" data-cfg="{&quot;exercises&quot;: [{&quot;fg&quot;: &quot;#767676&quot;, &quot;bg&quot;: &quot;#FFFFFF&quot;, &quot;large&quot;: false, &quot;explain&quot;: &quot;Light grey text is a classic borderline case. #767676 on white is the darkest grey that still passes 4.5 : 1.&quot;}, {&quot;fg&quot;: &quot;#999999&quot;, &quot;bg&quot;: &quot;#FFFFFF&quot;, &quot;large&quot;: false, &quot;explain&quot;: &quot;Too light: it fails even the 3 : 1 limit for large text.&quot;}, {&quot;fg&quot;: &quot;#FFFFFF&quot;, &quot;bg&quot;: &quot;#E67E22&quot;, &quot;large&quot;: true, &quot;explain&quot;: &quot;White on bright orange looks bold but falls just below even the 3 : 1 limit for large text.&quot;}, {&quot;fg&quot;: &quot;#0B3D91&quot;, &quot;bg&quot;: &quot;#FFFFFF&quot;, &quot;large&quot;: false, &quot;explain&quot;: &quot;Dark blue on white has high contrast.&quot;}, {&quot;fg&quot;: &quot;#FFFFFF&quot;, &quot;bg&quot;: &quot;#2ECC71&quot;, &quot;large&quot;: false, &quot;explain&quot;: &quot;White on bright green looks fine but is too low for body text.&quot;}, {&quot;fg&quot;: &quot;#222222&quot;, &quot;bg&quot;: &quot;#F1C40F&quot;, &quot;large&quot;: false, &quot;explain&quot;: &quot;Dark text on yellow works because the colours differ strongly in lightness.&quot;}]}"></div>
+</section>
+<section data-title="Hands-on lab: warm and cool" class="deep" data-kind="lab">
+<p>Warm or cool.</p>
+<div class="hx" data-lab="sort" data-id="col-warm" data-cfg="{&quot;cats&quot;: [&quot;Warm&quot;, &quot;Cool&quot;], &quot;exercises&quot;: [{&quot;prompt&quot;: &quot;Warm or cool colour?&quot;, &quot;items&quot;: [{&quot;t&quot;: &quot;Red&quot;, &quot;c&quot;: 0}, {&quot;t&quot;: &quot;Blue&quot;, &quot;c&quot;: 1}, {&quot;t&quot;: &quot;Orange&quot;, &quot;c&quot;: 0}, {&quot;t&quot;: &quot;Green&quot;, &quot;c&quot;: 1}, {&quot;t&quot;: &quot;Yellow&quot;, &quot;c&quot;: 0}, {&quot;t&quot;: &quot;Violet&quot;, &quot;c&quot;: 1}], &quot;explain&quot;: &quot;Warm: red, orange, yellow. Cool: blue, green, indigo, violet.&quot;}]}"></div>
+</section>
+<section data-title="Hands-on lab: colour rules" class="deep" data-kind="lab">
+<p>Colour theory quick checks.</p>
+<div class="hx" data-lab="choose" data-id="col-603010" data-cfg="{&quot;exercises&quot;: [{&quot;prompt&quot;: &quot;In the 60-30-10 rule, which colour should the main call-to-action button use?&quot;, &quot;options&quot;: [&quot;The 10% accent colour&quot;, &quot;The 60% main colour&quot;, &quot;The 30% secondary colour&quot;, &quot;Black&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Accent = 10% and draws the eye.&quot;}, {&quot;prompt&quot;: &quot;Mixing a colour with white gives a...&quot;, &quot;options&quot;: [&quot;Tint&quot;, &quot;Shade&quot;, &quot;Tone&quot;, &quot;Hue&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Tint = + white.&quot;}, {&quot;prompt&quot;: &quot;Mixing a colour with black gives a...&quot;, &quot;options&quot;: [&quot;Shade&quot;, &quot;Tint&quot;, &quot;Tone&quot;, &quot;Saturation&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Shade = + black.&quot;}, {&quot;prompt&quot;: &quot;Colours opposite each other on the wheel are...&quot;, &quot;options&quot;: [&quot;Complementary&quot;, &quot;Analogous&quot;, &quot;Primary&quot;, &quot;Tertiary&quot;], &quot;answer&quot;: [0], &quot;explain&quot;: &quot;Complementary.&quot;}]}"></div>
+</section>
+<section data-title="Practice" data-kind="practice">
+<div class="q"><span class="qn">Q26</span><span class="tag">Define</span>
+Define hue, saturation and value.
+<details><summary>Answer</summary><div class="ans">Hue: the colour itself. Saturation: intensity or purity of the colour. Value: how light or dark it is.</div></details>
+</div>
+<div class="q"><span class="qn">Q27</span><span class="tag">Apply</span>
+Plan a 60-30-10 scheme for a banking app.
+<details><summary>Answer</summary><div class="ans">60% white or light grey backgrounds, 30% navy blue for headers and panels, 10% orange for primary buttons.</div></details>
+</div>
+
+</section>

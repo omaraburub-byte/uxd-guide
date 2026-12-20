@@ -1,0 +1,826 @@
+[
+{
+"id": "g-user-experience-ux",
+"term": "User experience (UX)",
+"full": "",
+"def": "The overall experience of a person using a product, system or service: how easy it is, how it feels, and whether it meets their needs.",
+"u": "ux-basics.html",
+"ut": "What UX and UI are",
+"aliases": [
+"UX"
+],
+"auto": true
+},
+{
+"id": "g-ux-design",
+"term": "UX design",
+"full": "",
+"def": "The process of creating products that give meaningful and relevant experiences, covering research, structure, flows and testing.",
+"u": "ux-basics.html",
+"ut": "What UX and UI are",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-user-interface-ui",
+"term": "User interface (UI)",
+"full": "",
+"def": "The visual and interactive layer of a product: layout, colour, type, buttons, icons and how they respond.",
+"u": "ux-basics.html",
+"ut": "What UX and UI are",
+"aliases": [
+"UI"
+],
+"auto": true
+},
+{
+"id": "g-contextual-design",
+"term": "Contextual design",
+"full": "",
+"def": "A user-centred method that studies people in their real environment and designs around how they actually work.",
+"u": "ux-basics.html",
+"ut": "What UX and UI are",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-user-centred-design-ucd",
+"term": "User-centred design (UCD)",
+"full": "",
+"def": "An approach that involves users throughout design and development, iterating through analyse, design and evaluate.",
+"u": "ucd-design-thinking.html",
+"ut": "UCD and design thinking",
+"aliases": [
+"UCD"
+],
+"auto": true
+},
+{
+"id": "g-design-thinking",
+"term": "Design thinking",
+"full": "",
+"def": "A human-centred, hands-on problem-solving method with five stages: empathise, define, ideate, prototype, test.",
+"u": "ucd-design-thinking.html",
+"ut": "UCD and design thinking",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-empathy",
+"term": "Empathy",
+"full": "",
+"def": "Understanding what another person feels and needs by seeing the situation from their side.",
+"u": "ucd-design-thinking.html",
+"ut": "UCD and design thinking",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-sympathy",
+"term": "Sympathy",
+"full": "",
+"def": "Feeling sorry for someone from the outside, without sharing their point of view.",
+"u": "ucd-design-thinking.html",
+"ut": "UCD and design thinking",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-empathy-map",
+"term": "Empathy map",
+"full": "",
+"def": "A four-quadrant picture of a user: what they say, think, do and feel.",
+"u": "ucd-design-thinking.html",
+"ut": "UCD and design thinking",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-problem-statement",
+"term": "Problem statement",
+"full": "",
+"def": "A user-focused statement of the problem: a user needs something because of an insight. It does not state a solution.",
+"u": "ucd-design-thinking.html",
+"ut": "UCD and design thinking",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-goal-statement",
+"term": "Goal statement",
+"full": "",
+"def": "A short statement of what the design must achieve, built from the problem statement.",
+"u": "ucd-design-thinking.html",
+"ut": "UCD and design thinking",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-interaction-designer",
+"term": "Interaction designer",
+"full": "",
+"def": "A designer of how users and the product interact: behaviours, feedback and transitions.",
+"u": "ucd-design-thinking.html",
+"ut": "UCD and design thinking",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-information-architect",
+"term": "Information architect",
+"full": "",
+"def": "The person who organises and labels content so people can find it.",
+"u": "ucd-design-thinking.html",
+"ut": "UCD and design thinking",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-usability",
+"term": "Usability",
+"full": "",
+"def": "The extent to which specified users can achieve specified goals with effectiveness, efficiency and satisfaction in a specified context (ISO 9241).",
+"u": "usability.html",
+"ut": "Usability",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-learnability",
+"term": "Learnability",
+"full": "",
+"def": "How easy it is for users to do basic tasks the first time they meet the design.",
+"u": "usability.html",
+"ut": "Usability",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-efficiency",
+"term": "Efficiency",
+"full": "",
+"def": "How quickly users can perform tasks once they have learned the design.",
+"u": "usability.html",
+"ut": "Usability",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-memorability",
+"term": "Memorability",
+"full": "",
+"def": "How easily users can re-establish proficiency when they return after a period away.",
+"u": "usability.html",
+"ut": "Usability",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-error-tolerance",
+"term": "Error tolerance",
+"full": "",
+"def": "How many errors users make, how severe they are, and how easily users recover.",
+"u": "usability.html",
+"ut": "Usability",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-satisfaction",
+"term": "Satisfaction",
+"full": "",
+"def": "How pleasant it is to use the design.",
+"u": "usability.html",
+"ut": "Usability",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-user-research",
+"term": "User research",
+"full": "",
+"def": "Learning about the pains and pleasures of users through first-hand methods.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-primary-stakeholder",
+"term": "Primary stakeholder",
+"full": "",
+"def": "A person who uses the design directly: the end user.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-secondary-stakeholder",
+"term": "Secondary stakeholder",
+"full": "",
+"def": "A person who does not use the design directly but receives output from it, such as a senior manager reading reports.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-tertiary-stakeholder",
+"term": "Tertiary stakeholder",
+"full": "",
+"def": "A person who may not use the design at all but is affected by it, positively or negatively.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-quantitative-data",
+"term": "Quantitative data",
+"full": "",
+"def": "Information that can be written as numbers and measured.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-qualitative-data",
+"term": "Qualitative data",
+"full": "",
+"def": "Information about the nature or quality of something, not represented by numbers: opinions, reasons, feelings.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-subjective-data",
+"term": "Subjective data",
+"full": "",
+"def": "An opinion, memory or impression; not a provable fact.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-objective-data",
+"term": "Objective data",
+"full": "",
+"def": "A fact that can be proved and does not depend on opinion.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-open-question",
+"term": "Open question",
+"full": "",
+"def": "A question that allows a wide range of answers.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-closed-question",
+"term": "Closed question",
+"full": "",
+"def": "A question that offers a choice, such as yes or no, multiple choice or a rating scale.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [
+"direct question"
+],
+"auto": true
+},
+{
+"id": "g-leading-question",
+"term": "Leading question",
+"full": "",
+"def": "A question that pushes the answer in a direction or assumes something that may be false.",
+"u": "research-basics.html",
+"ut": "User research basics",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-card-sorting",
+"term": "Card sorting",
+"full": "",
+"def": "A method where participants group topics into categories that make sense to them, to design or evaluate information architecture.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-open-card-sort",
+"term": "Open card sort",
+"full": "",
+"def": "A card sort where participants create and name their own groups.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-closed-card-sort",
+"term": "Closed card sort",
+"full": "",
+"def": "A card sort where participants place cards into predefined categories.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-contextual-interview",
+"term": "Contextual interview",
+"full": "",
+"def": "An interview where researchers watch and listen to users working in their own environment.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-focus-group",
+"term": "Focus group",
+"full": "",
+"def": "A moderated discussion with typically 5 to 10 participants.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-online-survey",
+"term": "Online survey",
+"full": "",
+"def": "A structured questionnaire completed over the internet.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [
+"survey"
+],
+"auto": true
+},
+{
+"id": "g-eye-movement-tracking",
+"term": "Eye movement tracking",
+"full": "",
+"def": "A method that records where users look on a screen.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [
+"eye tracking"
+],
+"auto": true
+},
+{
+"id": "g-usability-testing",
+"term": "Usability testing",
+"full": "",
+"def": "Evaluating a product by watching representative users try typical tasks.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-expert-review",
+"term": "Expert review",
+"full": "",
+"def": "A review in which one expert walks through the interface looking for design, accessibility and usability issues.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-heuristic-evaluation",
+"term": "Heuristic evaluation",
+"full": "",
+"def": "A systematic expert review that checks an interface against the Nielsen–Molich usability heuristics.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-heuristic",
+"term": "Heuristic",
+"full": "",
+"def": "A fast, practical rule for solving problems or making decisions.",
+"u": "research-methods.html",
+"ut": "Research methods",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-competitor-analysis",
+"term": "Competitor analysis",
+"full": "",
+"def": "Studying competing products using methods such as heuristic evaluation, a competitive matrix and SWOT.",
+"u": "competitor-user-analysis.html",
+"ut": "Competitor and user analysis",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-swot",
+"term": "SWOT",
+"full": "Strengths, Weaknesses, Opportunities, Threats",
+"def": "An analysis of a product or competitor by its strengths, weaknesses, opportunities and threats.",
+"u": "competitor-user-analysis.html",
+"ut": "Competitor and user analysis",
+"aliases": [
+"SWOT analysis"
+],
+"auto": true
+},
+{
+"id": "g-direct-competitor",
+"term": "Direct competitor",
+"full": "",
+"def": "A competitor with the same customer, the same problem and the same solution.",
+"u": "competitor-user-analysis.html",
+"ut": "Competitor and user analysis",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-indirect-competitor",
+"term": "Indirect competitor",
+"full": "",
+"def": "A competitor that differs in the customer, the problem or the solution.",
+"u": "competitor-user-analysis.html",
+"ut": "Competitor and user analysis",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-persona",
+"term": "Persona",
+"full": "",
+"def": "A fictional but research-based representation of a key user group.",
+"u": "personas-affinity.html",
+"ut": "Personas and affinity diagrams",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-affinity-diagram",
+"term": "Affinity diagram",
+"full": "",
+"def": "A method that organises many notes into groups or themes by their relationships.",
+"u": "personas-affinity.html",
+"ut": "Personas and affinity diagrams",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-user-journey-map",
+"term": "User journey map",
+"full": "",
+"def": "A visual of the steps, actions and emotions a user goes through to achieve a goal.",
+"u": "user-stories-journeys.html",
+"ut": "User stories and journey maps",
+"aliases": [
+"journey map"
+],
+"auto": true
+},
+{
+"id": "g-user-story",
+"term": "User story",
+"full": "",
+"def": "A one-sentence description of a need from the user's viewpoint: user, need and value.",
+"u": "user-stories-journeys.html",
+"ut": "User stories and journey maps",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-pain-point",
+"term": "Pain point",
+"full": "",
+"def": "A step in the journey where the user struggles or is frustrated.",
+"u": "user-stories-journeys.html",
+"ut": "User stories and journey maps",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-information-architecture-ia",
+"term": "Information architecture (IA)",
+"full": "",
+"def": "The practice of organising, structuring and labelling content so users can find it.",
+"u": "information-architecture.html",
+"ut": "Information architecture",
+"aliases": [
+"IA"
+],
+"auto": true
+},
+{
+"id": "g-sitemap",
+"term": "Sitemap",
+"full": "",
+"def": "A diagram of the pages of a site and how they relate in a hierarchy.",
+"u": "information-architecture.html",
+"ut": "Information architecture",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-storyboard",
+"term": "Storyboard",
+"full": "",
+"def": "A sequence of drawn scenes showing a user in context using a product to solve a problem.",
+"u": "storyboarding.html",
+"ut": "Storyboarding",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-wireframe",
+"term": "Wireframe",
+"full": "",
+"def": "A blueprint of a page showing the position of elements, without final visual design.",
+"u": "wireframing.html",
+"ut": "Wireframing",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-low-fidelity-wireframe",
+"term": "Low-fidelity wireframe",
+"full": "",
+"def": "A rough sketch of the basic structure, often on paper.",
+"u": "wireframing.html",
+"ut": "Wireframing",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-mid-fidelity-wireframe",
+"term": "Mid-fidelity wireframe",
+"full": "",
+"def": "A more accurate, usually digital greyscale layout without images or custom fonts.",
+"u": "wireframing.html",
+"ut": "Wireframing",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-high-fidelity-wireframe",
+"term": "High-fidelity wireframe",
+"full": "",
+"def": "A detailed wireframe with real images, text and brand styling.",
+"u": "wireframing.html",
+"ut": "Wireframing",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-prototype",
+"term": "Prototype",
+"full": "",
+"def": "An early model of a product used to test ideas with users before building the real one.",
+"u": "prototyping.html",
+"ut": "Prototypes and UI components",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-ui-component-state",
+"term": "UI component state",
+"full": "",
+"def": "How a component looks and behaves in a situation: enabled, disabled, hover, focused, selected, activated, dragged, on, off or error.",
+"u": "prototyping.html",
+"ut": "Prototypes and UI components",
+"aliases": [
+"UI state"
+],
+"auto": false
+},
+{
+"id": "g-breadcrumbs",
+"term": "Breadcrumbs",
+"full": "",
+"def": "A trail of links showing where the user is in the site hierarchy.",
+"u": "prototyping.html",
+"ut": "Prototypes and UI components",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-modal",
+"term": "Modal",
+"full": "",
+"def": "An overlay that requires the user to decide before continuing.",
+"u": "prototyping.html",
+"ut": "Prototypes and UI components",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-colour-theory",
+"term": "Colour theory",
+"full": "",
+"def": "The study of how colours mix, match and affect people.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-warm-colours",
+"term": "Warm colours",
+"full": "",
+"def": "Red, orange and yellow: they suggest warmth, energy and passion.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-cool-colours",
+"term": "Cool colours",
+"full": "",
+"def": "Blue, green, indigo and violet: they suggest calm, trust and quiet.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-analogous-colours",
+"term": "Analogous colours",
+"full": "",
+"def": "Colours next to each other on the colour wheel.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-complementary-colours",
+"term": "Complementary colours",
+"full": "",
+"def": "Colours opposite each other on the colour wheel.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-60-30-10-rule",
+"term": "60-30-10 rule",
+"full": "",
+"def": "Use 60% a dominant colour, 30% a secondary colour and 10% an accent colour.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-hue",
+"term": "Hue",
+"full": "",
+"def": "The colour itself.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-saturation",
+"term": "Saturation",
+"full": "",
+"def": "The intensity or purity of a colour.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-shade",
+"term": "Shade",
+"full": "",
+"def": "A colour mixed with black.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-tint",
+"term": "Tint",
+"full": "",
+"def": "A colour mixed with white.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-tone",
+"term": "Tone",
+"full": "",
+"def": "A colour mixed with grey.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-contrast-ratio",
+"term": "Contrast ratio",
+"full": "",
+"def": "The measure of lightness difference between text and background; WCAG AA needs 4.5 : 1 for normal text and 3 : 1 for large text.",
+"u": "colour-theory.html",
+"ut": "Colour theory",
+"aliases": [
+"contrast"
+],
+"auto": false
+},
+{
+"id": "g-visual-weight",
+"term": "Visual weight",
+"full": "",
+"def": "How strongly an element attracts attention.",
+"u": "visual-design-principles.html",
+"ut": "Visual design principles",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-visual-hierarchy",
+"term": "Visual hierarchy",
+"full": "",
+"def": "An arrangement where the eye moves easily from the most important element to the next.",
+"u": "visual-design-principles.html",
+"ut": "Visual design principles",
+"aliases": [],
+"auto": true
+},
+{
+"id": "g-proximity",
+"term": "Proximity",
+"full": "",
+"def": "The closeness of elements, which makes them look related.",
+"u": "visual-design-principles.html",
+"ut": "Visual design principles",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-alignment",
+"term": "Alignment",
+"full": "",
+"def": "Placing elements on shared lines so they look organised and related.",
+"u": "visual-design-principles.html",
+"ut": "Visual design principles",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-z-pattern",
+"term": "Z-pattern",
+"full": "",
+"def": "A scan path across top, diagonal, bottom for pages with little text.",
+"u": "visual-design-principles.html",
+"ut": "Visual design principles",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-f-pattern",
+"term": "F-pattern",
+"full": "",
+"def": "A scan path for text-heavy pages: top line, a shorter line lower, then down the left.",
+"u": "visual-design-principles.html",
+"ut": "Visual design principles",
+"aliases": [],
+"auto": false
+},
+{
+"id": "g-the-fold",
+"term": "The fold",
+"full": "",
+"def": "The part of a page visible before scrolling.",
+"u": "visual-design-principles.html",
+"ut": "Visual design principles",
+"aliases": [
+"fold"
+],
+"auto": false
+}
+]

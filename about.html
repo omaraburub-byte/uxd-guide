@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · User Experience Design: a study guide</title>
+<meta name="description" content="What this guide is based on and how to use it.">
+<meta name="claude:search" content="A free study guide to user experience design with one page per topic: UX and UI, design thinking, usability, user research, personas, journey maps, wireframes, prototypes, colour and visual design, with worked examples, hands-on labs and a glossary.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Math&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UXD.guide">
+<meta property="og:title" content="About · User Experience Design: a study guide">
+<meta property="og:description" content="What this guide is based on and how to use it.">
+<meta property="og:image" content="https://omaraburub-byte.github.io/uxd-guide/assets/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="UXD.guide: User experience design, simply. A free study guide for the User Experience Design course.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f7f6f3">
+<link rel="stylesheet" href="assets/site.css?v=d2a0210c">
+<script>try{var t=localStorage.getItem('mg-theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'}catch(e){}</script><script>try{if(localStorage.getItem('mg-side')==='1')document.documentElement.classList.add('side-hidden');if(localStorage.getItem('mg-side-mini')==='1')document.documentElement.classList.add('side-mini');if(localStorage.getItem('mg-rc-mini')==='1')document.documentElement.classList.add('rc-mini')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M1 1 L11 6 L1 11 Z" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5"/></marker>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="var(--ink)" stroke-width="1.8"/></marker>
+<marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="var(--blue)" stroke-width="1.8"/></marker>
+<marker id="dia" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="12" markerHeight="9" orient="auto"><path d="M1 5 L7 1 L13 5 L7 9 Z" fill="var(--card)" stroke="var(--ink)" stroke-width="1.4"/></marker>
+</defs></svg>
+<div class="ruler" aria-hidden="true"><i id="prog"></i></div>
+<header class="top">
+  <button class="iconbtn menu-btn" id="menuBtn" aria-label="Open topics" aria-expanded="false" aria-controls="side"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  <a class="brand" href="index.html"><b>UXD<em>.</em>guide</b><span class="mono">user experience design, simply</span></a>
+  <nav class="topnav" aria-label="Guide pages"><a href="glossary.html">Glossary</a><a href="formulas.html">Cheat sheet</a><a href="practice.html">Practice</a><a href="flashcards.html">Flashcards</a></nav>
+  <a class="prog-chip" id="progChip" href="index.html#progress" title="Your progress on this device">0%</a>
+  <div class="search" role="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Search topics and terms…" autocomplete="off" aria-label="Search the guide"><div class="results" id="res"></div></div>
+  <button class="iconbtn" id="theme" aria-label="Switch light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="shell">
+  <nav class="side" id="side" aria-label="All topics"><button type="button" class="mini-btn" id="sideMini" aria-label="Shrink topics panel" title="Shrink"><span aria-hidden="true">‹</span></button><div class="side-links"><a href="index.html">Home</a><a href="glossary.html">Glossary</a><a href="formulas.html">Cheat sheet</a><a href="practice.html">Practice</a><a href="flashcards.html">Flashcards</a></div><div class="part" data-part="1"><h4><svg class="ring" viewBox="0 0 30 30" aria-hidden="true"><circle class="bg" cx="15" cy="15" r="12"/><circle class="fg" cx="15" cy="15" r="12" pathLength="100"/><text x="15" y="19.4" text-anchor="middle">1</text></svg><span class="mono">Part 1</span><span class="nm">Foundations</span></h4><ul><li><a href="ux-basics.html">What UX and UI are</a></li><li><a href="ucd-design-thinking.html">UCD and design thinking</a></li><li><a href="usability.html">Usability</a></li></ul></div><div class="part" data-part="2"><h4><svg class="ring" viewBox="0 0 30 30" aria-hidden="true"><circle class="bg" cx="15" cy="15" r="12"/><circle class="fg" cx="15" cy="15" r="12" pathLength="100"/><text x="15" y="19.4" text-anchor="middle">2</text></svg><span class="mono">Part 2</span><span class="nm">User research</span></h4><ul><li><a href="research-basics.html">User research basics</a></li><li><a href="research-methods.html">Research methods</a></li><li><a href="competitor-user-analysis.html">Competitor and user analysis</a></li></ul></div><div class="part" data-part="3"><h4><svg class="ring" viewBox="0 0 30 30" aria-hidden="true"><circle class="bg" cx="15" cy="15" r="12"/><circle class="fg" cx="15" cy="15" r="12" pathLength="100"/><text x="15" y="19.4" text-anchor="middle">3</text></svg><span class="mono">Part 3</span><span class="nm">Presenting the findings</span></h4><ul><li><a href="personas-affinity.html">Personas and affinity diagrams</a></li><li><a href="user-stories-journeys.html">User stories and journey maps</a></li></ul></div><div class="part" data-part="4"><h4><svg class="ring" viewBox="0 0 30 30" aria-hidden="true"><circle class="bg" cx="15" cy="15" r="12"/><circle class="fg" cx="15" cy="15" r="12" pathLength="100"/><text x="15" y="19.4" text-anchor="middle">4</text></svg><span class="mono">Part 4</span><span class="nm">Structure and flow</span></h4><ul><li><a href="information-architecture.html">Information architecture</a></li><li><a href="storyboarding.html">Storyboarding</a></li></ul></div><div class="part" data-part="5"><h4><svg class="ring" viewBox="0 0 30 30" aria-hidden="true"><circle class="bg" cx="15" cy="15" r="12"/><circle class="fg" cx="15" cy="15" r="12" pathLength="100"/><text x="15" y="19.4" text-anchor="middle">5</text></svg><span class="mono">Part 5</span><span class="nm">Wireframes and prototypes</span></h4><ul><li><a href="wireframing.html">Wireframing</a></li><li><a href="prototyping.html">Prototypes and UI components</a></li></ul></div><div class="part" data-part="6"><h4><svg class="ring" viewBox="0 0 30 30" aria-hidden="true"><circle class="bg" cx="15" cy="15" r="12"/><circle class="fg" cx="15" cy="15" r="12" pathLength="100"/><text x="15" y="19.4" text-anchor="middle">6</text></svg><span class="mono">Part 6</span><span class="nm">Visual design</span></h4><ul><li><a href="colour-theory.html">Colour theory</a></li><li><a href="visual-design-principles.html">Visual design principles</a></li></ul></div><div class="part" data-part="7"><h4><svg class="ring" viewBox="0 0 30 30" aria-hidden="true"><circle class="bg" cx="15" cy="15" r="12"/><circle class="fg" cx="15" cy="15" r="12" pathLength="100"/><text x="15" y="19.4" text-anchor="middle">7</text></svg><span class="mono">Part 7</span><span class="nm">Worked exercises</span></h4><ul><li><a href="exercise-empathy-persona.html">Empathy maps and personas</a></li><li><a href="exercise-storyboard-wireframe.html">Storyboard and wireframes</a></li></ul></div><p class="note">Based on the lecture slides and exercises of the course <b>User Experience Design (UXD)</b>.</p></nav>
+  <main id="main" tabindex="-1"><div class="col"><div class="hero"><div class="crumb"><span class="mono">About</span></div><h1>About this guide</h1><p class="lede">A free, plain-language study guide for <b>User Experience Design</b>. One page per topic, with worked examples, hands-on labs, practice with answers and a glossary.</p></div><section class="blk reveal" id="what-it-is-based-on"><div class="sh"><h2>What it is based on</h2></div>
+<p class="ex">Based on the lecture slides and exercises of the course <b>User Experience Design (UXD)</b>.</p><p class="ex">The pages follow the lecture slides (Chapters 1 to 12) and the four practical exercises (empathy maps, personas, storyboarding and wireframing). The slides appear in the right-hand column next to the topic they belong to.</p>
+</section><section class="blk reveal" id="how-to-use-it"><div class="sh"><h2>How to use it</h2></div>
+<ul><li>Follow the parts in order, or jump to a topic from the sidebar.</li><li>Scroll a page and the matching lecture slides tick off. Click a slide to enlarge it.</li><li>Do the <b>Hands-on labs</b>: sorting, ordering, and a real colour-contrast checker.</li><li>Switch a page to <b>Quick revision</b> to see only the key rules, tables and mistakes.</li><li>Open <b>Practice</b> for every worked problem and a random quiz, and <b>Flashcards</b> for quick recall.</li><li>Press <b>/</b> to search. Your progress is saved on this device only.</li></ul>
+</section><section class="blk reveal" id="notes"><div class="sh"><h2>Notes</h2></div>
+<p class="ex">This is an unofficial study aid, not a replacement for the lectures. Where a topic is explained in a short slide, the page adds a plain-language explanation and an example.</p>
+</section><footer class="foot"><p class="credit">Based on the lecture slides and exercises of the course <b>User Experience Design (UXD)</b>.</p><div class="links"><a href="index.html">UXD.guide</a><a href="glossary.html">Glossary</a><a href="formulas.html">Cheat sheet</a><a href="practice.html">Practice</a><a href="about.html">About</a></div></footer></div></main>
+  
+</div>
+<script>window.MG={base:"",lang:"en",t:{"more": "More", "right": "Correct.", "wrong": "Not quite.", "noHits": "No match for “%s”.", "k_topic": "TOPIC", "k_section": "SECTION", "k_term": "TERM", "k_page": "PAGE"}}</script>
+<script src="assets/data.en.js?v=d2a0210c"></script>
+<script src="assets/site.js?v=d2a0210c"></script>
+<script src="assets/slides.js?v=d2a0210c"></script>
+<script src="assets/labs.js?v=d2a0210c"></script>
+<script src="assets/progress.js?v=d2a0210c"></script>
+</body>
+</html>

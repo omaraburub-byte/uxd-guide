@@ -1,0 +1,257 @@
+[
+[
+"UX basics",
+"UX vs UI",
+"UX is the whole experience and journey; UI is the interface (look and behaviour) that is part of it."
+],
+[
+"UX basics",
+"What does poor UX cause?",
+"Frustrated users, abandoned tasks, errors, complaints, lost customers and a damaged brand."
+],
+[
+"UX basics",
+"What is contextual design?",
+"A user-centred method that studies people in their real environment and designs around how they work."
+],
+[
+"UCD and design thinking",
+"UCD process stages",
+"Analyse, design, evaluate (repeated)."
+],
+[
+"UCD and design thinking",
+"Five stages of design thinking",
+"Empathise, Define, Ideate, Prototype, Test."
+],
+[
+"UCD and design thinking",
+"Empathy vs sympathy",
+"Empathy: understand from their side. Sympathy: feel sorry from outside."
+],
+[
+"UCD and design thinking",
+"Empathy map quadrants",
+"Says, Thinks, Does, Feels."
+],
+[
+"UCD and design thinking",
+"Problem statement pattern",
+"[User] needs [need] because [insight]."
+],
+[
+"UCD and design thinking",
+"Problem vs goal statement",
+"Problem: what is wrong for the user. Goal: what the design will achieve."
+],
+[
+"Usability",
+"ISO 9241 usability",
+"Effectiveness, efficiency and satisfaction for specified users, goals and context."
+],
+[
+"Usability",
+"Nielsen's five components",
+"Learnability, efficiency, memorability, error tolerance, satisfaction."
+],
+[
+"Usability",
+"Who needs which component?",
+"Beginners: learnability. Infrequent users: memorability. Experts: efficiency."
+],
+[
+"Research",
+"Three stakeholder types",
+"Primary use it; secondary get its output; tertiary are affected by it."
+],
+[
+"Research",
+"Quantitative vs qualitative",
+"Numbers and measures vs nature and reasons."
+],
+[
+"Research",
+"Subjective vs objective",
+"Opinion or impression vs provable fact."
+],
+[
+"Research",
+"Three question types",
+"Open, closed, leading."
+],
+[
+"Research",
+"Open vs closed card sort",
+"Open: users make and name groups. Closed: groups are given."
+],
+[
+"Research",
+"Individual interview length",
+"30 minutes to an hour, one user."
+],
+[
+"Research",
+"Focus group size",
+"5 to 10 participants, moderated."
+],
+[
+"Research",
+"Contextual interview",
+"Watching users in their own environment, no script."
+],
+[
+"Research",
+"Heuristic evaluation",
+"An expert checks the interface against Nielsen–Molich heuristics."
+],
+[
+"Research",
+"Direct competitor",
+"Same customer, same problem, same solution."
+],
+[
+"Research",
+"SWOT",
+"Strengths, Weaknesses, Opportunities, Threats."
+],
+[
+"Research",
+"Why not ask users what they want?",
+"They cannot always express needs or know what technology can do."
+],
+[
+"Presenting results",
+"Five persona elements",
+"Header, demographics, description, motivations/goals, frustrations."
+],
+[
+"Presenting results",
+"Affinity diagram",
+"Sticky notes grouped into themes by relationship."
+],
+[
+"Presenting results",
+"User story format",
+"As a [user], I want [need], so that [value]."
+],
+[
+"Presenting results",
+"Persona, story, journey (book analogy)",
+"Persona = character; story = plot; journey map = outline."
+],
+[
+"Presenting results",
+"Journey map parts",
+"Tasks, actions, emotions, pain points, opportunities."
+],
+[
+"Structure",
+"Sitemap",
+"A diagram of pages and their hierarchy."
+],
+[
+"Structure",
+"Five IA types",
+"Categories, tasks, search, time, people."
+],
+[
+"Structure",
+"Storyboard elements",
+"Character, scene, plot, narrative."
+],
+[
+"Structure",
+"Two storyboard types",
+"Big picture (whole experience) and close-up (the interaction)."
+],
+[
+"Wireframes and prototypes",
+"Three wireframe fidelities",
+"Low (sketch), mid (grey digital), high (real content and styling)."
+],
+[
+"Wireframes and prototypes",
+"Wireframe tools",
+"Figma, Adobe XD, Balsamiq."
+],
+[
+"Wireframes and prototypes",
+"Checkbox vs radio",
+"Checkbox: zero or more. Radio: exactly one."
+],
+[
+"Wireframes and prototypes",
+"UI component states",
+"Enabled, disabled, hover, focused, selected, activated, dragged, on, off, error."
+],
+[
+"Wireframes and prototypes",
+"Breadcrumbs",
+"Shows the path and where you are."
+],
+[
+"Colour",
+"Primary colours",
+"Red, yellow, blue."
+],
+[
+"Colour",
+"Secondary colours",
+"Orange, green, purple."
+],
+[
+"Colour",
+"Warm vs cool",
+"Warm: red, orange, yellow. Cool: blue, green, indigo, violet."
+],
+[
+"Colour",
+"60-30-10",
+"60% main, 30% secondary, 10% accent."
+],
+[
+"Colour",
+"Hue, saturation, value",
+"Colour, intensity, lightness."
+],
+[
+"Colour",
+"Shade, tint, tone",
+"+ black, + white, + grey."
+],
+[
+"Colour",
+"WCAG AA contrast",
+"4.5 : 1 normal text; 3 : 1 large text."
+],
+[
+"Visual design",
+"Visual weight",
+"How strongly an element attracts attention: contrast, size, depth."
+],
+[
+"Visual design",
+"Pattern-breaking",
+"Change the repeated pattern where you want attention."
+],
+[
+"Visual design",
+"Proximity",
+"Closeness makes elements look related."
+],
+[
+"Visual design",
+"Z vs F pattern",
+"Z: sparse pages. F: text-heavy pages."
+],
+[
+"Visual design",
+"The fold",
+"The part visible without scrolling."
+],
+[
+"Visual design",
+"What do eyes go to first?",
+"Faces, then the largest, highest-contrast text."
+]
+]
